@@ -34,17 +34,40 @@ Payment gateways in WooCommerce are class based and can be added through traditi
 
 Estilo websites sells clothing apparels, shoes, accessories, sunglasses and bags. A user can browse through the catalog and choose what he/she wishes to buy.
 
+**Relationship with other domain objects**
+
+* Products-Wishlist : Products can be added to Wishlist
+* Products-Shopping Cart : Products can be added to shopping cart
+* Products-User : User can view the products
+
 2. **Wishlist**
 
 Estilo provides a wishlist option, which is a list of the products a user likes. Wishlist products can be added to the cart.
+
+**Relationship with other domain objects**
+
+*Wishlist-Products : Wishlist contains products
+*Wishlist-User : Users can edit/update products in Wishlist
 
 3. **Shopping Cart**
 
 Estilo provides a shopping cart which contains products a user is ready to buy. 
 
+**Relationship with other domain objects**
+
+*Shopping Cart-Products : Shopping Cart contains products
+*Shopping Cart-User : User can edit shopping cart
+
 4. **User**
 
 A user is also a domain object.
+
+**Relationship with other domain objects**
+
+*User-Products : User can view products
+*User-Wishlist : User can add products to wishlist
+*User-Shopping Cart : User can add products to shopping cart
+
 
 ## Human Users
 
