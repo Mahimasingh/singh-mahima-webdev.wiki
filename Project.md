@@ -46,6 +46,8 @@ Estilo provides a shopping cart which contains products a user is ready to buy.
 
 A user is also a domain object.
 
+## Human Users
+
 1. **Administrators**
 
 Administrators are responsible to monitor the website. They have the permissions to add/delete the products. They can delete the comments/reviews provided by the customers who buy products.
