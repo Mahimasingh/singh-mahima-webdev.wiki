@@ -82,12 +82,12 @@ Administrators are responsible to monitor the website. They have the permissions
 
 **Relationship with other users**
 
-*Administrator-Buyer : Buyers can contact administrator for more information regarding a product
-*Administrator-Marketing Staff : Administrator can talk to marketing staff regarding payments and delivery charges.
+* Administrator-Buyer : Buyers can contact administrator for more information regarding a product
+* Administrator-Marketing Staff : Administrator can talk to marketing staff regarding payments and delivery charges.
 
 **Relationship with domain objects**
-*Administrator-Products : Administrators add/delete/modify products
-*Administrator-Wishlist : Administrator can view Wishlist to see which products are in demand 
+* Administrator-Products : Administrators add/delete/modify products
+* Administrator-Wishlist : Administrator can view Wishlist to see which products are in demand 
 
 2. **Buyers**
 
@@ -102,13 +102,13 @@ Buyers as the name suggests are those users who can browse the catalog, add to t
 
 **Relationship with other users**
 
-*Administrator-Buyer : Buyers can contact administrator for more information regarding a product
-*Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
+* Administrator-Buyer : Buyers can contact administrator for more information regarding a product
+* Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
 
 **Relationship with domain objects**
-*Buyers-Products : Buyers can buy products
-*Buyers-Wishlist : Buyers can add/delete products in wishlist
-*Buyers-shopping cart : Buyers can add/delete products in wishlist
+* Buyers-Products : Buyers can buy products
+* Buyers-Wishlist : Buyers can add/delete products in wishlist
+* Buyers-shopping cart : Buyers can add/delete products in wishlist
 
 
 3. **Marketing Staff**
@@ -122,9 +122,9 @@ Marketing staff are those people who are responsible to check if payments have b
 
 **Relationship with other users**
 
-*Administrator-Marketing staff : Marketing staff can contact administrator for more information regarding a product
-*Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
+* Administrator-Marketing staff : Marketing staff can contact administrator for more information regarding a product
+* Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
 
 **Relationship with domain objects**
 
-*Marketing Staff-Products : Marketing staff can update price of products
+* Marketing Staff-Products : Marketing staff can update price of products
