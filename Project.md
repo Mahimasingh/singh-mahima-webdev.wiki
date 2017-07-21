@@ -14,7 +14,7 @@ preferences.
 
 ESTILO is a fashion and life-style e-commerce retail website.Customer can browse through the product catalog and add the items to shopping cart. He/She can  proceed to checkout as long as his/her shopping cart is not empty. Customer will require to login to the system when he proceed to checkout, or he can create an account if he not yet have one. The order will charge to the credit card registered in customer's account. Customer need to provides full name, email address, phone number, credit card and billing address details when creating an account.Customer can login to the system to maintain his account information, such as changing phone number,address, and credit card details, and check the status of his orders upon order received, the sales staff will process the order by charge to customer's credit card. Once the order has been charged, he will then mark the order as paid and pass to courier company and deliver them to customer. If the items customer ordered is out of stock, then the order will mark as on hold.Once the item is arrived, the order will pass to courier company for delivery. Customer can return it by register in the online shop. Courier company will collect the item from customer and sales staff will refund the money for that item. Marketing staff responsible to maintain the product catalog. He can also setup the promotion item list and send promotion email to customer.
 
-## API used 
+# API used 
 
 1. **UniteU Retail API**
 
@@ -28,9 +28,9 @@ Facebook Login with the Facebook SDK for JavaScript enables people to sign into 
 
 Payment gateways in WooCommerce are class based and can be added through traditional plugins
 
-## Domain Objects
+# Domain Objects
 
-1. **Products**
+## 1. **Products**
 
 Estilo websites sells clothing apparels, shoes, accessories, sunglasses and bags. A user can browse through the catalog and choose what he/she wishes to buy.
 
@@ -40,7 +40,7 @@ Estilo websites sells clothing apparels, shoes, accessories, sunglasses and bags
 * Products-Shopping Cart : Products can be added to shopping cart
 * Products-User : User can view the products
 
-2. **Wishlist**
+## 2. **Wishlist**
 
 Estilo provides a wishlist option, which is a list of the products a user likes. Wishlist products can be added to the cart.
 
@@ -49,7 +49,7 @@ Estilo provides a wishlist option, which is a list of the products a user likes.
 * Wishlist-Products : Wishlist contains products
 * Wishlist-User : Users can edit/update products in Wishlist
 
-3. **Shopping Cart**
+## 3. **Shopping Cart**
 
 Estilo provides a shopping cart which contains products a user is ready to buy. 
 
@@ -58,7 +58,7 @@ Estilo provides a shopping cart which contains products a user is ready to buy.
 * Shopping Cart-Products : Shopping Cart contains products
 * Shopping Cart-User : User can edit shopping cart
 
-4. **User**
+## 4. **User**
 
 A user is also a domain object.
 
@@ -69,9 +69,9 @@ A user is also a domain object.
 * User-Shopping Cart : User can add products to shopping cart
 
 
-## Human Users
+# Human Users
 
-1. **Administrators**
+## 1. **Administrators**
 
 Administrators are responsible to monitor the website. They have the permissions to add/delete the products. They can delete the comments/reviews provided by the customers who buy products.
 
@@ -89,7 +89,7 @@ Administrators are responsible to monitor the website. They have the permissions
 * Administrator-Products : Administrators add/delete/modify products
 * Administrator-Wishlist : Administrator can view Wishlist to see which products are in demand 
 
-2. **Buyers**
+## 2. **Buyers**
 
 Buyers as the name suggests are those users who can browse the catalog, add to the wishlist and eventually buy products from the website.
 
@@ -111,7 +111,7 @@ Buyers as the name suggests are those users who can browse the catalog, add to t
 * Buyers-shopping cart : Buyers can add/delete products in wishlist
 
 
-3. **Marketing Staff**
+## 3. **Marketing Staff**
 
 Marketing staff are those people who are responsible to check if payments have been made successfully, and the products are delivered to the desired customers. If a product is defected, they are responsible to give the buyers a refund. They should also notify administrators regarding the same.
 
