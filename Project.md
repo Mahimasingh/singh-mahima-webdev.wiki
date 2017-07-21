@@ -16,29 +16,29 @@ ESTILO is a fashion and life-style e-commerce retail website.Customer can browse
 
 ## API used 
 
-1. ****UniteU Retail API
+1. **** UniteU Retail API
 
 UniteU Technologies is an e-commerce provider. Its Retail API provides an open integration path for merchants and 3rd developers to connect to the UniteU Connected Commerce platform. The Retail API enables the integration of back-office and retail management systems with UniteU. It can be used to add on to any of the existing retail management and POS integrations that UniteU offers as off-the-shelf solutions along with providing custom integration paths for systems not currently available as off-the-shelf solutions from UniteU. 
 
-2. ****Facebook SDK for JavaScript
+2. **** Facebook SDK for JavaScript
 
 Facebook Login with the Facebook SDK for JavaScript enables people to sign into your web page with their Facebook credentials
 
-3. ****Payment Gateway API
+3. **** Payment Gateway API
 
 Payment gateways in WooCommerce are class based and can be added through traditional plugins
 
 ## Domain Objects
 
-1. ****Products
+1. **** Products
 
 Estilo websites sells clothing apparels, shoes, accessories, sunglasses and bags. A user can browse through the catalog and choose what he/she wishes to buy.
 
-2. ****Wishlist
+2. **** Wishlist
 
 Estilo provides a wishlist option, which is a list of the products a user likes. Wishlist products can be added to the cart.
 
-3. ****Shopping Cart
+3. **** Shopping Cart
 
 Estilo provides a shopping cart which contains products a user is ready to buy. 
 
@@ -46,14 +46,14 @@ Estilo provides a shopping cart which contains products a user is ready to buy.
 
 A user is also a domain object.
 
-1. ****Administrators
+1. **** Administrators
 
 Administrators are responsible to monitor the website. They have the permissions to add/delete the products. They can delete the comments/reviews provided by the customers who buy products.
 
-2. ****Buyers
+2. **** Buyers
 
 Buyers as the name suggests are those users who can browse the catalog, add to the wishlist and eventually buy products from the website.
 
-3. ****Marketing Staff
+3. **** Marketing Staff
 
 Marketing staff are those people who are responsible to check if payments have been made successfully, and the products are delivered to the desired customers. If a product is defected, they are responsible to give the buyers a refund. They should also notify administrators regarding the same.
