@@ -46,8 +46,8 @@ Estilo provides a wishlist option, which is a list of the products a user likes.
 
 **Relationship with other domain objects**
 
-*Wishlist-Products : Wishlist contains products
-*Wishlist-User : Users can edit/update products in Wishlist
+* Wishlist-Products : Wishlist contains products
+* Wishlist-User : Users can edit/update products in Wishlist
 
 3. **Shopping Cart**
 
@@ -55,8 +55,8 @@ Estilo provides a shopping cart which contains products a user is ready to buy.
 
 **Relationship with other domain objects**
 
-*Shopping Cart-Products : Shopping Cart contains products
-*Shopping Cart-User : User can edit shopping cart
+* Shopping Cart-Products : Shopping Cart contains products
+* Shopping Cart-User : User can edit shopping cart
 
 4. **User**
 
@@ -64,9 +64,9 @@ A user is also a domain object.
 
 **Relationship with other domain objects**
 
-*User-Products : User can view products
-*User-Wishlist : User can add products to wishlist
-*User-Shopping Cart : User can add products to shopping cart
+* User-Products : User can view products
+* User-Wishlist : User can add products to wishlist
+* User-Shopping Cart : User can add products to shopping cart
 
 
 ## Human Users
@@ -75,10 +75,56 @@ A user is also a domain object.
 
 Administrators are responsible to monitor the website. They have the permissions to add/delete the products. They can delete the comments/reviews provided by the customers who buy products.
 
+**Goals** 
+
+* Administrators are responsible to add/update/delete products.
+* Administrators are responsible for updating/viewing reviews of buyers
+
+**Relationship with other users**
+
+*Administrator-Buyer : Buyers can contact administrator for more information regarding a product
+*Administrator-Marketing Staff : Administrator can talk to marketing staff regarding payments and delivery charges.
+
+**Relationship with domain objects**
+*Administrator-Products : Administrators add/delete/modify products
+*Administrator-Wishlist : Administrator can view Wishlist to see which products are in demand 
+
 2. **Buyers**
 
 Buyers as the name suggests are those users who can browse the catalog, add to the wishlist and eventually buy products from the website.
 
+**Goals** 
+
+* Buyers are responsible to buy products.
+* Buyers can add review for products.
+* Buyers can add products to wishlist.
+* Buyers can add products to shopping cart.
+
+**Relationship with other users**
+
+*Administrator-Buyer : Buyers can contact administrator for more information regarding a product
+*Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
+
+**Relationship with domain objects**
+*Buyers-Products : Buyers can buy products
+*Buyers-Wishlist : Buyers can add/delete products in wishlist
+*Buyers-shopping cart : Buyers can add/delete products in wishlist
+
+
 3. **Marketing Staff**
 
 Marketing staff are those people who are responsible to check if payments have been made successfully, and the products are delivered to the desired customers. If a product is defected, they are responsible to give the buyers a refund. They should also notify administrators regarding the same.
+
+**Goals** 
+
+* Marketing staff are responsible to see delivery of products.
+* Marketing staff are responsible to edit price if products.
+
+**Relationship with other users**
+
+*Administrator-Marketing staff : Marketing staff can contact administrator for more information regarding a product
+*Buyer-Marketing Staff : Buyers can talk to marketing staff regarding payments and delivery charges.
+
+**Relationship with domain objects**
+
+*Marketing Staff-Products : Marketing staff can update price of products
