@@ -12,9 +12,19 @@ Project Prototype is a draft version of final project. This shows basic function
 
 # Testing
 In mongo database I have created some sample users to test the prototype.
-* UserId : alice password : alice
-* userId : bob password : bob
-* userId : charlie password : charlie
-Login to the website with these credentials. 
-* My Cart Butt
+* UserId : **alice** password : **alice**
+* userId : **bob** password : **bob**
+* userId : **charlie** password : **charlie**
+
+Login to the website with these credentials.
+ 
+## User to User Relationship
+* Click on **WishLists I follow** button on profile page to see users wishList followed by the logged in user.
+* Click on **Online Users** button on profile page to see other registered users and their wishList
+
+## User to Domain Relationship
+* Click on **Products** on any page to check website catalog.
+* Click on ""My Cart** on the profile page to check products in the cart.
+* Click on **My WishList** button on profile page to check products in the wishList.
+
 
