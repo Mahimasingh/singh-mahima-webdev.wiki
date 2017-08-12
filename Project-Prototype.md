@@ -11,15 +11,10 @@ Project Prototype is a draft version of final project. This shows basic function
 * Anonymous user can browse through the catalog without logging in.
 
 # Testing
-* In mongo database I have created some sample users to test the prototype.
-UserId : alice
-password : alice
-
-userId : bob
-password : bob
-
-userId : charlie
-password : charlie
-
-*Login to the website with these credentials.
+In mongo database I have created some sample users to test the prototype.
+* UserId : alice password : alice
+* userId : bob password : bob
+* userId : charlie password : charlie
+Login to the website with these credentials. 
+* My Cart Butt
 
