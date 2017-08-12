@@ -1,7 +1,9 @@
 # Introduction
 Project Prototype is a draft version of final project. This shows basic functionalities of Estilo. This is simple wireframe to show how navigation and logic works.Prototypes can be used for visualizing and communicating ideas or concepts.
 
-## Deployed Code : https://webdev-project-app.herokuapp.com/#!/
+# Deployed Code 
+
+https://webdev-project-app.herokuapp.com/#!/
 
 # Characteristics
 * A user is able to log into the system to see basic details : First Name, Last Name, Sex.
