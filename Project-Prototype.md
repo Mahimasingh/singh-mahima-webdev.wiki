@@ -1,6 +1,8 @@
 # Introduction
 Project Prototype is a draft version of final project. This shows basic functionalities of Estilo. This is simple wireframe to show how navigation and logic works.Prototypes can be used for visualizing and communicating ideas or concepts.
 
+## Deployed Code : https://webdev-project-app.herokuapp.com/#!/
+
 # Characteristics
 * A user is able to log into the system to see basic details : First Name, Last Name, Sex.
 * User has the option to see the products in the cart
@@ -24,7 +26,7 @@ Login to the website with these credentials.
 
 ## User to Domain Relationship
 * Click on **Products** on any page to check website catalog.
-* Click on ""My Cart** on the profile page to check products in the cart.
+* Click on **My Cart** on the profile page to check products in the cart.
 * Click on **My WishList** button on profile page to check products in the wishList.
 
 
