@@ -5,6 +5,10 @@ Project Prototype is a draft version of final project. This shows basic function
 
 https://webdev-project-app.herokuapp.com/#!/
 
+# Github Link
+
+https://github.com/Mahimasingh/webdev-project
+
 # Characteristics
 * A user is able to log into the system to see basic details : First Name, Last Name, Sex.
 * User has the option to see the products in the cart
