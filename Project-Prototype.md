@@ -1,0 +1,25 @@
+# Introduction
+Project Prototype is a draft version of final project. This shows basic functionalities of Estilo. This is simple wireframe to show how navigation and logic works.Prototypes can be used for visualizing and communicating ideas or concepts.
+
+# Characteristics
+* A user is able to log into the system to see basic details : First Name, Last Name, Sex.
+* User has the option to see the products in the cart
+* User has the option to see the products in wishList
+* User has the option to see the WishLists he/she is following
+* User has the option to see other online users
+* User can browse to see the products.
+* Anonymous user can browse through the catalog without logging in.
+
+# Testing
+* In mongo database I have created some sample users to test the prototype.
+UserId : alice
+password : alice
+
+userId : bob
+password : bob
+
+userId : charlie
+password : charlie
+
+*Login to the website with these credentials.
+
