@@ -15,7 +15,7 @@ In mongo database I have created some sample users to test the prototype. Please
 
 ## Admin
 
-#### UserId : **alice** password : **alice**
+#### UserId : _alice_ password : _alice_
 After Logging in an admin will have permissions to 
 * Show All Buyers
 * Show All Shopping Carts
