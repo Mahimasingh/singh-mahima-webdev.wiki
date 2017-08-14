@@ -13,42 +13,42 @@ https://github.com/Mahimasingh/webdev-project
 # Testing
 In mongo database I have created some sample users to test the prototype. Please find below the credentials and featured services.
 
-### Admin
+## Admin
 
-* UserId : **alice** password : **alice**
-* After Logging in an admin will have permissions to 
-1. Show All Buyers
-2. Show All Shopping Carts
-3. Show All WishLists
-4. Show Delivery Staff
-5. Show All Products in the catalog
-6. Add a Product to the catalog
-7. Logout
+#### UserId : **alice** password : **alice**
+After Logging in an admin will have permissions to 
+* Show All Buyers
+* Show All Shopping Carts
+* Show All WishLists
+* Show Delivery Staff
+* Show All Products in the catalog
+* Add a Product to the catalog
+* Logout
 
-### Delivery Staff
+## Delivery Staff
 
-* userId : **charlie** password : **charlie**
-* After Logging in delivery person will have permissions to 
-1. Show order that needs to be delivered
-2. Logout
+#### userId : **charlie** password : **charlie**
+After Logging in delivery person will have permissions to 
+* Show order that needs to be delivered
+* Logout
 
-### Buyers
+## Buyers
 
-* userId : **bob** password : **bob**
-* userId : **daniel** password : **daniel**
-* userId : **trudy** password : **trudy**
+#### userId : **bob** password : **bob**
+#### userId : **daniel** password : **daniel**
+#### userId : **trudy** password : **trudy**
 
 * After Logging in buyer will have permissions to 
-1. Update the details
-2. View the shopping Cart details for user
-3. View the wishlist details for user
-4. Wishlists user follows
-5. Option to unfollow the wishlist
-6. Unregister from Estilo
-7. Logout from website
-8. See other online users 
-9. Follow wishlists of other online users
-10. See products by types.
+* Update the details
+* View the shopping Cart details for user
+* View the wishlist details for user
+* Wishlists user follows
+* Option to unfollow the wishlist
+* Unregister from Estilo
+* Logout from website
+* See other online users 
+* Follow wishlists of other online users
+* See products by types.
 
 
 
