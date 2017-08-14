@@ -13,9 +13,9 @@ https://github.com/Mahimasingh/webdev-project
 # Testing
 In mongo database I have created some sample users to test the prototype. Please find below the credentials and featured services.
 
-## Admin
+1. ## Admin
 
-#### UserId : _alice_  password : _alice_
+1.1 #### UserId : _alice_  password : _alice_
 After Logging in an admin will have permissions to 
 * Show All Buyers
 * Show All Shopping Carts
@@ -25,18 +25,18 @@ After Logging in an admin will have permissions to
 * Add a Product to the catalog
 * Logout
 
-## Delivery Staff
+2. ## Delivery Staff
 
-#### userId : _charlie_  password : _charlie_
+2.1 #### UserId : _charlie_  password : _charlie_
 After Logging in delivery person will have permissions to 
 * Show order that needs to be delivered
 * Logout
 
-## Buyers
+3. ## Buyers
 
-#### userId :_bob_    password : _bob_
-#### userId : _daniel_ password : _daniel_
-#### userId : _trudy_  password : _trudy_
+3.1 #### UserId :_bob_    password : _bob_
+3.2 #### UserId : _daniel_ password : _daniel_
+3.3 #### UserId : _trudy_  password : _trudy_
 
 * After Logging in buyer will have permissions to 
 * Update the details
