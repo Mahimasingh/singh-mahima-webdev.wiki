@@ -15,7 +15,8 @@ In mongo database I have created some sample users to test the prototype. Please
 
 ## Admin
 
-#### UserId : _alice_ password : _alice_
+#### UserId : _alice_ 
+#### password : _alice_
 After Logging in an admin will have permissions to 
 * Show All Buyers
 * Show All Shopping Carts
@@ -27,16 +28,17 @@ After Logging in an admin will have permissions to
 
 ## Delivery Staff
 
-#### userId : **charlie** password : **charlie**
+#### userId : _charlie_ 
+#### password : _charlie_
 After Logging in delivery person will have permissions to 
 * Show order that needs to be delivered
 * Logout
 
 ## Buyers
 
-#### userId : **bob** password : **bob**
-#### userId : **daniel** password : **daniel**
-#### userId : **trudy** password : **trudy**
+#### userId :_ bob_    password : _bob_
+#### userId : _daniel_ password : _daniel_
+#### userId : _trudy_  password : _trudy_
 
 * After Logging in buyer will have permissions to 
 * Update the details
