@@ -1,6 +1,6 @@
 # Introduction
 
-This is a Proof Of Concepts demo for the EStilo Website proposal. It provides a short summary on what is the main idea behind this website and how to use this demo. Try the live demo here : https://webdev-project-app.herokuapp.com/#!/ebay
+This is a Proof Of Concepts demo for the EStilo Website proposal. It provides a short summary on what is the main idea behind this website and how to use this demo. Try the live demo here : https://singh-mahima-webdev.herokuapp.com/project/home.html
 
 To achieve this, it uses ebay Finding API to fetch the products and Apache server. 
 
