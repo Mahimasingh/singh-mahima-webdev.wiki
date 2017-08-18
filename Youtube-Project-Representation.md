@@ -20,3 +20,13 @@ The data is stored in Mongo DB remote database on heroku. The database has user,
 * users -> product : Many to many relationship
 * users -> shopping Cart : One to one
 * users -> WishList : One to one
+
+# Features
+
+* Login
+* Register
+* View/Add/Delete orders from cart
+* View/Add/Delete orders in WishList
+* View/Add to follow wishList of users
+* Add/Delete/Edit/View Product
+
