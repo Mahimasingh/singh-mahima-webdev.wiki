@@ -1,15 +1,23 @@
 # Introduction
 Estilo is a shopping retail website marketing apparels, watches, shoes, bags, accessories and jewelry. It is a MEAN stack web application which caters services and functionalities over a broad spectrum. Since there are diverse relationship among users and domains, testing is an important step in project development. Please find below the relationships and methods to test them.
 
+# Deployed Link 
+
+https://webdev-project-app.herokuapp.com/#!/
+
+# Repository
+
+https://github.com/Mahimasingh/webdev-project
+
 # User to User Relationship
 
 Well there are three logged in users : Buyer, Delivery Staff and Administrator.
 
-### Buyer and Buyer relationship
+### Buyer and Buyer 
 
 A buyer can log into the application and view her details. She can see other online users and can choose to follow them. She can view the wishLists she is following and can choose to Unfollow them.
 
-### Buyer and Admin relationship
+### Buyer and Admin 
 
 A buyer and admin relationship is more of view only relationship. Admin can monitor the activities of buyer by which products a buyer is adding to the cart and wishlist. Buyer is indirectly related to administrator, as buyer can only view/buy a product added by an administrator.
 
