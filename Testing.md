@@ -75,6 +75,6 @@ username : **admin** password : **admin**
 username : **charlie** password : **charlie**
 
 * Buyers
-username : **bob** password : **bob**
-username : **daniel** password **daniel** 
+1. username : **bob** password : **bob**
+2. username : **daniel** password **daniel** 
 
